@@ -14,7 +14,6 @@ List of some fusion techniques [This could help as we will have to fuse two bran
 1. convolution
 
 Space Efficient tensor operations:
-
 1. https://arxiv.org/pdf/1901.11261.pdf
 
 
