@@ -9,7 +9,7 @@ Image features are extracted using a CNN, and the features are arranged to form 
 #### Question Features:
 Question features are extracted using LSTM, giving a final output vector of shape `h`.
 
-<img src="https://user-images.githubusercontent.com/46635452/129332949-65574cab-1fd3-461c-96fe-bca4f1d05ff6.png" height="350">
+<img src="https://user-images.githubusercontent.com/46635452/129332949-65574cab-1fd3-461c-96fe-bca4f1d05ff6.png" height="300">
 
 
 ### Dataset and training details:
