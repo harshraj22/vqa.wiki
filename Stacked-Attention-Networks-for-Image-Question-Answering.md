@@ -2,6 +2,12 @@
 
 
 ### Architectural overview:
+##### Image Features:
+![A3282E37-3636-4209-9C86-DA8BF62D2191_4_5005_c](https://user-images.githubusercontent.com/46635452/129331784-e221bd8f-7923-4298-a9c7-1606e857789a.jpeg)
+
+#### Question Features:
+<img src="https://user-images.githubusercontent.com/46635452/129332949-65574cab-1fd3-461c-96fe-bca4f1d05ff6.png" height="350">
+
 
 ### Dataset and training details:
 
