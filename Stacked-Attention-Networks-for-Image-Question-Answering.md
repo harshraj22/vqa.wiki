@@ -2,27 +2,27 @@
 
 
 ### 1. Architectural overview:
-##### 1.1 Image Features:
-Image features are extracted using a CNN, and the features (vi) are arranged to form a `m x h` matrix.
-![A3282E37-3636-4209-9C86-DA8BF62D2191_4_5005_c](https://user-images.githubusercontent.com/46635452/129331784-e221bd8f-7923-4298-a9c7-1606e857789a.jpeg)
+> ##### 1.1 Image Features:
+> Image features are extracted using a CNN, and the features (vi) are arranged to form a `m x h` matrix.
+> ![A3282E37-3636-4209-9C86-DA8BF62D2191_4_5005_c](https://user-images.githubusercontent.com/46635452/129331784-e221bd8f-7923-4298-a9c7-1606e857789a.jpeg)
 
 #### 1.2 Question Features:
-Question features are extracted using LSTM, giving a final output vector (vq) of shape `h`.
+> Question features are extracted using LSTM, giving a final output vector (vq) of shape `h`.
 
-<img src="https://user-images.githubusercontent.com/46635452/129332949-65574cab-1fd3-461c-96fe-bca4f1d05ff6.png" height="300">
+> <img src="https://user-images.githubusercontent.com/46635452/129332949-65574cab-1fd3-461c-96fe-bca4f1d05ff6.png" height="300">
 
-#### 1.3 Attention:
-Attention is calculated, with query as the question feature vector (vq) and the image features (vi) as values. The weighted sum of values gives a new vector of shape `h`. This is used as question feature vector (vq) for calculating attention in next step.
-Successive attention scores are calculated, and the question feature vector (vq) keeps on getting updated, adding more information from image feature vectors to itself.
+> #### 1.3 Attention:
+> Attention is calculated, with query as the question feature vector (vq) and the image features (vi) as values. The weighted sum of values gives a new vector of shape `h`. This is used as question feature vector (vq) for calculating attention in next step.
+> Successive attention scores are calculated, and the question feature vector (vq) keeps on getting updated, adding more information from image feature vectors to itself.
 
-#### 1.4 Word Generation:
-The final question vector (vq), which contains information from image feature vector, is passed through a Linear layer, giving output vector of shape `vocab_len`. The predicted word is found by taking the argmax of the output feature vector.
+> #### 1.4 Word Generation:
+> The final question vector (vq), which contains information from image feature vector, is passed through a Linear layer, giving output vector of shape `vocab_len`. The predicted word is found by taking the argmax of the output feature vector.
 
 ### 2. Dataset and training details:
-#### 2.1 Dataset & augumentation:
+> #### 2.1 Dataset & augumentation:
 
-#### 2.2 Training & Loss functions:
-The authors train with batch size of 100, with SGD as optimizer. Gradient Clipping and dropout are used for stabilization.
+> #### 2.2 Training & Loss functions:
+> The authors train with batch size of 100, with SGD as optimizer. Gradient Clipping and dropout are used for stabilization.
 
 ### 3. Our results:
 
