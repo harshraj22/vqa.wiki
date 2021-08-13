@@ -19,6 +19,10 @@ Successive attention scores are calculated, and the question feature vector (vq)
 The final question vector (vq), which contains information from image feature vector, is passed through a Linear layer, giving output vector of shape `vocab_len`. The predicted word is found by taking the argmax of the output feature vector.
 
 ### 2. Dataset and training details:
+#### 2.1 Dataset & augumentation:
+
+#### 2.2 Training & Loss functions:
+The authors train with batch size of 100, with SGD as optimizer. Gradient Clipping and dropout are used for stabilization.
 
 ### 3. Our results:
 
