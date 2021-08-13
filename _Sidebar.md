@@ -4,4 +4,4 @@
 
 ## Ideas and results:
 
-- Newer ideas that we tried, and their corresponding results.
+- [Idea List](https://github.com/harshraj22/vqa/wiki/Ideas).
