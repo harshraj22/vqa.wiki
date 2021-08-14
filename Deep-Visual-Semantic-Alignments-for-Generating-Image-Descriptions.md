@@ -1,4 +1,4 @@
-## Deep Visual-Semantic Alignments for Generating Image Descriptions: [[paper]()], [[code]()]
+## Deep Visual-Semantic Alignments for Generating Image Descriptions: [[paper](https://arxiv.org/abs/1412.2306)], [[code](https://github.com/karpathy/neuraltalk2)]
 
 
 ### 1.
