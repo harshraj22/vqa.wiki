@@ -1,6 +1,6 @@
 Source: [gist](https://gist.github.com/harshraj22/cc64a15c658f964f588ff5c13bacbcde)
 
-* 1x1 convolutions have been extensively used to reduce the number of parameters without affecting the results much
+* [1x1 convolutions](https://arxiv.org/abs/1312.4400) have been extensively used to reduce the number of parameters without affecting the results much
 * Deep Mutual Learning: Unlike bagging/ boosting, models learn jointly, and help each other to fit well
 * Skip connections: Help solving `degradation problem` without adding parameters.
 * `Hard Sample Mining`
