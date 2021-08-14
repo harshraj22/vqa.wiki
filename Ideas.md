@@ -20,5 +20,7 @@ Space Efficient tensor operations:
 1. There exist better evaluation metrics than rule based ones (BLEU, CIDER) as @akhileshkb was mentioning yesterday. reference
 1. Loss functions similar to classification problem might not be the best idea. Rather exploration of loss function which takes into account the meaning of words might be helpful.
 
-* Knowledge distillation for building small models (small num of parameters) with high performance.
+<hr>
 
+* Knowledge distillation for building small models (small num of parameters) with high performance.            
+* Intermediate feedback: Introduce a loss function for middle layers of CNN, generate ground truth by some existing rule based methods (eg edge detectors).
