@@ -1,9 +1,9 @@
 ## Deep Visual-Semantic Alignments for Generating Image Descriptions: [[paper](https://arxiv.org/abs/1412.2306)], [[code](https://github.com/karpathy/neuraltalk2)]
 
 
-### 1.
+### 1. Architectural Overview:
 
-### 2.
+### 2. Dataset and Training Details:
 
 ### 3.Our results:
 ###### ToDo: Crosscheck the images on server. Maybe scp to laptop and see they are the same image what they are expected to be.
