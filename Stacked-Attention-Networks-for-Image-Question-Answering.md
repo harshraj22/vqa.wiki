@@ -1,4 +1,5 @@
-## Stacked Attention Networks for Image Question Answering: [[paper](https://arxiv.org/pdf/1511.02274.pdf)], [[code]()]
+## Stacked Attention Networks for Image Question Answering: [[paper](https://arxiv.org/abs/1511.02274)], [[code]()]
+###### Submitted: _7 Nov 2015_
 
 
 ### 1. Architectural overview:
