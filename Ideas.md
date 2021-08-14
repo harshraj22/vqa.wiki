@@ -22,5 +22,5 @@ Space Efficient tensor operations:
 
 <hr>
 
-* Knowledge distillation for building small models (small num of parameters) with high performance.            
+* [Knowledge distillation](https://arxiv.org/abs/2006.05525) for building small models (small num of parameters) with high performance.            
 * Intermediate feedback: Introduce a loss function for middle layers of CNN, generate ground truth by some existing rule based methods (eg edge detectors).
