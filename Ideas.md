@@ -17,7 +17,7 @@ Space Efficient tensor operations:
 1. https://arxiv.org/pdf/1901.11261.pdf
 
 
-1. There exist better evaluation metrics than rule based ones (BLEU, CIDER) as @akhileshkb was mentioning yesterday. reference
+1. There exist better evaluation metrics than rule based ones (BLEU, CIDER) as @akhileshkb was mentioning. [reference](https://arxiv.org/pdf/2008.12009.pdf)
 1. Loss functions similar to classification problem might not be the best idea. Rather exploration of loss function which takes into account the meaning of words might be helpful.
 
 <hr>
