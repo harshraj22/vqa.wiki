@@ -12,6 +12,8 @@
 > <img src="https://user-images.githubusercontent.com/46635452/129332949-65574cab-1fd3-461c-96fe-bca4f1d05ff6.png" height="300">
 
 > #### 1.3 Attention:
+> ![image](https://user-images.githubusercontent.com/46635452/129433854-0c223aa5-33d8-42db-b8cd-c8ee9bd3e128.png)
+
 > Attention is calculated, with query as the question feature vector (v<sub>q</sub>) and the image features (v<sub>i</sub>) as values. The weighted sum of values gives a new vector of shape `h`. This is used as question feature vector (v<sub>q</sub>) for calculating attention in next step.
 > Successive attention scores are calculated, and the question feature vector (v<sub>q</sub>) keeps on getting updated, adding more information from image feature vectors to itself.
 
