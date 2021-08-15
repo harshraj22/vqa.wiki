@@ -32,3 +32,10 @@ Space Efficient tensor operations:
 * smart circle crop technique
 * progressive learning
 * Continual Learning
+
+<hr>
+
+Interesting Dataset  
+* CLEVER (https://cs.stanford.edu/people/jcjohns/clevr/)  
+a simpler synthetic dataset made of sphere, cube and cone.  
+We can may be start with this and move forward.
