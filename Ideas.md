@@ -29,3 +29,5 @@ Space Efficient tensor operations:
 * Generate captions using a captioning model, and use the captions, with the question to generate the answers.
 * Network Pruning
 * multi-plateau ensemble of FPN (Feature Pyramid Network)
+* smart circle crop technique
+* progressive learning
