@@ -31,3 +31,4 @@ Space Efficient tensor operations:
 * multi-plateau ensemble of FPN (Feature Pyramid Network)
 * smart circle crop technique
 * progressive learning
+* Continual Learning
