@@ -28,3 +28,4 @@ Space Efficient tensor operations:
 * domain divergence and zero-shot probing
 * Generate captions using a captioning model, and use the captions, with the question to generate the answers.
 * Network Pruning
+* multi-plateau ensemble of FPN (Feature Pyramid Network)
