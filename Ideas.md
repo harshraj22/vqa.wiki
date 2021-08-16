@@ -26,7 +26,7 @@ Space Efficient tensor operations:
 * Intermediate feedback: Introduce a loss function for middle layers of CNN, generate ground truth by some existing rule based methods (eg edge detectors).
 
 * domain divergence and zero-shot probing
-* Generate captions using a captioning model, and use the captions, with the question to generate the answers.
+* ~Generate captions using a captioning model, and use the captions, with the question to generate the answers.~ [here](https://arxiv.org/pdf/2106.13445v1.pdf)
 * Network Pruning
 * multi-plateau ensemble of FPN (Feature Pyramid Network)
 * smart circle crop technique
