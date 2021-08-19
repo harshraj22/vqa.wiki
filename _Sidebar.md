@@ -4,7 +4,7 @@
 - [Deep Visual Semantic Alignments for Generating Image Descriptions
 ](https://github.com/harshraj22/vqa/wiki/Deep-Visual-Semantic-Alignments-for-Generating-Image-Descriptions)
 - [Multimodel Compact Bilinear Pooling](https://github.com/harshraj22/vqa/wiki/Multimodel-Compact-Bilinear-Pooling)
-- [Show Attend and Tell](https://github.com/harshraj22/vqa/wiki/Show-Attend-and-Tell-:))  
+- [Show Attend and Tell](https://github.com/harshraj22/vqa/wiki/Show-Attend-and-Tell-:) )  
 
 ## Ideas and results:
 
