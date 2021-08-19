@@ -32,6 +32,7 @@ Space Efficient tensor operations:
 * smart circle crop technique
 * progressive learning
 * Continual Learning
+* Weight Normalization
 
 <hr>
 
