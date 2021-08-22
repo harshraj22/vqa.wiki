@@ -5,8 +5,49 @@
 ### 1. Architectural overview:
 They show using grid features from as their visual representation instead of popularly used region features from bottom up attention.
 > ##### 1.1 Grid Augmented Module:
-> On flattening the feature maps from the image features extractors, the spatial representation of grids is lost. This module is intended to help capturing the spatial representation.
->  
+> On flattening the feature maps (h, w, d) from the image features extractors, the spatial representation of grids is lost. This module is intended to help capturing the spatial representation.
+>  They calculate Relative Geometric Relationships between grids λ<sub>g</sub> ∈ R <sup>N×N</sup>, where N = hxw, which is essentially giving indexes to each cell, and passing that index vector through a fully connected layer (nn.Linear) followed by ReLU activation.
+```python
+# https://github.com/zhangxuying1004/RSTNet/blob/cfec0b296a7ddbe0a4a820d9c2a656fb1a1ee96c/models/rstnet/grid_aug.py#L49
+def get_relative_pos(x, batch_size, norm_len):
+    x = x.view(1, -1, 1).expand(batch_size, -1, -1)
+    return  x / norm_len
+
+
+def get_grids_pos(batch_size, seq_len, grid_size=(7, 7)):
+    assert seq_len == grid_size[0] * grid_size[1]
+
+    # record the pos of each grid according to the form of region box
+    x = torch.arange(0, grid_size[0]).float().cuda()
+    y = torch.arange(0, grid_size[1]).float().cuda()
+
+    px_min = x.view(-1, 1).expand(-1, grid_size[0]).contiguous().view(-1)
+    py_min = y.view(1, -1).expand(grid_size[1], -1).contiguous().view(-1)
+
+    px_max = px_min + 1
+    py_max = py_min + 1
+
+    # scale pos
+    rpx_min = get_relative_pos(px_min, batch_size, grid_size[0])
+    rpy_min = get_relative_pos(py_min, batch_size, grid_size[1])
+
+    rpx_max = get_relative_pos(px_max, batch_size, grid_size[0])
+    rpy_max = get_relative_pos(py_max, batch_size, grid_size[1])
+
+    return rpx_min, rpy_min, rpx_max, rpy_max
+    # shapes: torch.Size([1, 49, 1]), torch.Size([1, 49, 1]), torch.Size([1, 49, 1]), torch.Size([1, 49, 1])
+
+"""
+[x.item() for x in (rpx_max * 7)[0]]
+>>> [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 
+2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 
+3.000000238418579, 3.000000238418579, 3.000000238418579, 3.000000238418579, 3.000000238418579, 3.000000238418579, 3.000000238418579, 
+4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 
+5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 
+6.000000476837158, 6.000000476837158, 6.000000476837158, 6.000000476837158, 6.000000476837158, 6.000000476837158, 6.000000476837158, 
+7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0]
+"""
+```
 
 ### 2. Dataset and training details:
 ### 3. Our results:
