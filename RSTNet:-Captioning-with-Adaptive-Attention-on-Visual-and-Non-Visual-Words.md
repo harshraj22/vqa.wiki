@@ -57,6 +57,10 @@ print([x.item() for x in (rpx_max * 7)[0]])
 <img src="https://user-images.githubusercontent.com/46635452/130344875-8233c88b-ed63-49df-a029-7998b89e8622.png" height="50" ></img> 
 
 > ##### 1.2 Adaptive Attention Module:
+> The motivation behind this module is that not all generated words have to have strong correspondence with the visual features of image. For example, the word `with` in the generated caption of the given image is considered a non-visual word, compared to the word `man` (a visual word). The the context of sentence is more important for generating the non visual words, compared to the case of generating a visual word, where image features play a key role.
+
+> <img src="https://user-images.githubusercontent.com/46635452/130345323-a3e576c5-5073-4fcf-8f17-69744c9638bc.png" height="150" alt="Image from RSTNet Paper" ></img> 
+
 
 
 ### 2. Dataset and training details:
