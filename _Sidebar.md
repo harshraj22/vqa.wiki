@@ -5,6 +5,7 @@
 ](https://github.com/harshraj22/vqa/wiki/Deep-Visual-Semantic-Alignments-for-Generating-Image-Descriptions)
 - [Multimodel Compact Bilinear Pooling](https://github.com/harshraj22/vqa/wiki/Multimodel-Compact-Bilinear-Pooling)
 - [Show Attend and Tell](https://github.com/harshraj22/vqa/wiki/Show-Attend-and-Tell)  
+- [RSTNet: Captioning with Adaptive Attention on Visual and Non-Visual Words](https://github.com/harshraj22/vqa/wiki/RSTNet:-Captioning-with-Adaptive-Attention-on-Visual-and-Non-Visual-Words)
 
 ## Ideas and results:
 
