@@ -5,6 +5,8 @@
 ### 1. Architectural overview:
 They show using grid features from as their visual representation instead of popularly used region features from bottom up attention.
 > ##### 1.1 Grid Augmented Module:
+> ![image](https://user-images.githubusercontent.com/46635452/130344939-240fd5f4-fdca-4e78-b503-23121672142d.png)
+
 > On flattening the feature maps (h, w, d) from the image features extractors, the spatial representation of grids is lost. This module is intended to help capturing the spatial representation.
 >  They calculate Relative Geometric Relationships between grids λ<sub>g</sub> ∈ R <sup>N×N</sup>, where N = hxw, which is essentially giving indexes to each cell, and passing that index vector through a fully connected layer (nn.Linear) followed by ReLU activation.
 ```python
