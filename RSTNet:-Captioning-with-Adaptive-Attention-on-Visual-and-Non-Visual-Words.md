@@ -50,10 +50,11 @@ def get_grids_pos(batch_size, seq_len, grid_size=(7, 7)):
 7.0, 7.0, 7.0, 7.0, 7.0, 7.0, 7.0]
 """
 ```
-> This indexed positional encoding is used while calculating the attention. Equation 12 gets modified to equation 14
-![image](https://user-images.githubusercontent.com/46635452/130344839-ccb0984b-3247-45a9-a944-fc8d9d8916e8.png)        
-![image](https://user-images.githubusercontent.com/46635452/130344875-8233c88b-ed63-49df-a029-7998b89e8622.png)
+> This indexed positional encoding is used while calculating the attention. Equation 12 gets modified to equation 14       
+<img src="https://user-images.githubusercontent.com/46635452/130344839-ccb0984b-3247-45a9-a944-fc8d9d8916e8.png" height="50" ></img>        
+<img src="https://user-images.githubusercontent.com/46635452/130344875-8233c88b-ed63-49df-a029-7998b89e8622.png" height="50" ></img> 
 
+> ##### 1.2 Adaptive Attention Module:
 
 
 ### 2. Dataset and training details:
