@@ -1,4 +1,4 @@
-# Towards VQA Models That Can Read
+# Towards VQA Models That Can Read [[Paper](https://arxiv.org/pdf/1904.08920v2.pdf)]
 
 ## Architectural Overview
 
