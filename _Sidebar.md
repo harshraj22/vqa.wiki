@@ -7,6 +7,7 @@
 - [Show Attend and Tell](https://github.com/harshraj22/vqa/wiki/Show-Attend-and-Tell)  
 - [RSTNet: Captioning with Adaptive Attention on Visual and Non-Visual Words](https://github.com/harshraj22/vqa/wiki/RSTNet:-Captioning-with-Adaptive-Attention-on-Visual-and-Non-Visual-Words)
 - [Towards VQA Models That Can Read](https://github.com/harshraj22/vqa/wiki/Towards-VQA-Models-That-Can-Read)
+- [Show, Ask, Attend and Answer](https://github.com/harshraj22/vqa/wiki/Show,-Ask,-Attend,-and-Answer:-A-Strong-Baseline-For-Visual-Question-Answering)
 ## Ideas and results:
 
 - [Idea List](https://github.com/harshraj22/vqa/wiki/Ideas).
