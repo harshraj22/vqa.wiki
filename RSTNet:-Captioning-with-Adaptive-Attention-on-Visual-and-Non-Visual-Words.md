@@ -61,6 +61,7 @@ print([x.item() for x in (rpx_max * 7)[0]])
 
 > <img src="https://user-images.githubusercontent.com/46635452/130345323-a3e576c5-5073-4fcf-8f17-69744c9638bc.png" height="150" alt="Image from RSTNet Paper" ></img> 
 
+> Instead of predicting word using the hidden state h<sub>t</sub> directly,language signals and, visual signals output by encoder and the hidden states are combined together to measure the contribution of visual signals and language signal for each word prediction
 
 
 ### 2. Dataset and training details:
