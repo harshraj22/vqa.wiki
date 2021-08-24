@@ -10,3 +10,6 @@
 ## Ideas and results:
 
 - [Idea List](https://github.com/harshraj22/vqa/wiki/Ideas).
+
+## Challenge
+- [Challenges Page](https://github.com/harshraj22/vqa/wiki/Challenges)
