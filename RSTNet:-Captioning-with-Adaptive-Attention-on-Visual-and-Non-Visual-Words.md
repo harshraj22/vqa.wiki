@@ -65,4 +65,5 @@ print([x.item() for x in (rpx_max * 7)[0]])
 
 
 ### 2. Dataset and training details:
+The authors optimize non-differentiable CIDER score directly using [Self Critical Sequence Training](https://arxiv.org/abs/1612.00563)
 ### 3. Our results:
