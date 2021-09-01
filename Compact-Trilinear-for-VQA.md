@@ -1,0 +1,1 @@
+![](https://github.com/harshraj22/vqa/blob/main/compact-trilinear/Screenshot%20from%202021-09-01%2021-39-42.png)
