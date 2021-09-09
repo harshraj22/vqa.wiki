@@ -4,6 +4,9 @@
 - Used Bert tokenizer.
 ![image](https://user-images.githubusercontent.com/46635452/132516762-1047b3ea-6496-4eb7-96aa-0dd14e8fc80e.png)
 
+![image](https://user-images.githubusercontent.com/46635452/132751477-a145fad9-044d-40dc-9f02-56aae87c08dc.png)
+
+
 
 ### Dataset details:
 - Dataset is created using ground truth from CLEVER dataset, and additional images are taken from Tiny-Imagenet dataset.
