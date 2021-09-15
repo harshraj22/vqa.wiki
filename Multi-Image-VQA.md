@@ -17,3 +17,7 @@
 - Used ReduceOnPlatue learning rate scheduler with patience 6.
 - total loss = `word classification loss + lambda * image classification loss`, with current lambda value 100.
 ![LossGraph](https://user-images.githubusercontent.com/46635452/132392846-f1873d14-05cc-410a-acb6-ce461680e0db.png)
+
+
+### Light Model
+![image](https://user-images.githubusercontent.com/46635452/133483209-9ff377ed-c310-4dea-9735-f3d11e48e42c.png)
