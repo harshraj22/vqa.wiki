@@ -20,4 +20,4 @@
 
 
 ### Light Model
-![image](https://user-images.githubusercontent.com/46635452/133483209-9ff377ed-c310-4dea-9735-f3d11e48e42c.png)
+![image](https://user-images.githubusercontent.com/46635452/133502401-58c9600c-f145-402d-b574-d587767177f1.png)
