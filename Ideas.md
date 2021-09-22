@@ -44,7 +44,6 @@ a simpler synthetic dataset made of sphere, cube and cone.
 We can may be start with this and move forward.
 
 <hr>
-Weight Normalization:  
-https://papers.nips.cc/paper/6114-weight-normalization-a-simple-reparameterization-to-accelerate-training-of-deep-neural-networks.pdf#:~:text=We%20present%20weight%20normalization%3A%20a%20reparameterization%20of%20the,we%20speed%20up%20convergence%20of%20stochastic%20gradient%20descent.
+Weight Normalization:  [paper](https://proceedings.neurips.cc/paper/2016/file/ed265bc903a5a097f61d3ec064d96d2e-Paper.pdf#:~:text=We%20present%20weight%20normalization%3A%20a%20reparameterization%20of%20the,we%20speed%20up%20convergence%20of%20stochastic%20gradient%20descent)
 
 * [Image text retrival](https://arxiv.org/abs/2001.07966)
