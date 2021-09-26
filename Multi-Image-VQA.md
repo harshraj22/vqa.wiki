@@ -19,5 +19,8 @@
 ![LossGraph](https://user-images.githubusercontent.com/46635452/132392846-f1873d14-05cc-410a-acb6-ce461680e0db.png)
 
 
-### Light Model
-![image](https://user-images.githubusercontent.com/46635452/133502401-58c9600c-f145-402d-b574-d587767177f1.png)
+### Results
+|sr. No | Model | Dataset | Image Accuracy | word Accuracy |
+|-------|-------|---------|----------------|---------------|
+| 1     | vgg + Attention + Trainable embedding | Textvqa + CLEVER | 90    | 32  |
+| 2.    | vgg + Attention + Trainable embedding | VQA2.0 + Caltech256 | 61 | 19  |
