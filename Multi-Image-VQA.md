@@ -20,7 +20,7 @@
 
 
 ### Results
-|sr. No | Model | Dataset | Image Accuracy | word Accuracy |
-|-------|-------|---------|----------------|---------------|
-| 1     | vgg + Attention + Trainable embedding | Textvqa + CLEVER | 90    | 32  |
-| 2.    | vgg + Attention + Trainable embedding | VQA2.0 + Caltech256 | 61 | 19  |
+|sr. No | Model | Dataset | Image Accuracy | word Accuracy | epochs |
+|-------|-------|---------|----------------|---------------|--------|
+| 1     | vgg + Attention + Trainable embedding | Textvqa + CLEVER | 90    | 32  | 90 |
+| 2.    | vgg + Attention + Trainable embedding | VQA2.0 + Caltech256 | 61 | 19  | 90 |
