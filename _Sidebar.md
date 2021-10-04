@@ -17,3 +17,6 @@
 
 ## Challenge
 - [Challenges Page](https://github.com/harshraj22/vqa/wiki/Challenges)
+
+## To Do:
+- [Answer them all](https://arxiv.org/pdf/1903.00366.pdf)
