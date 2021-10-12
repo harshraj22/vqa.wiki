@@ -11,3 +11,10 @@ question.
 2. question parser
 3. program executor  
 
+
+Expaining:  
+CLEVER has automatic question generator. So, they have some grammer and stuff. This paper tries to represent the question sentence as programe.   
+images, they first get the mask then run rcnn and get [shape, color, material, size, x, y ,z ] ... doable right. Not very tough for neural network to learn this.  
+
+Then they execute the question program on image features.  Done that's it. So, this can't be used for any general images. Very specific datasets like CLEVER, minecrafts wud work.
+
