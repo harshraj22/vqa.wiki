@@ -14,7 +14,7 @@ question.
 
 Expaining:  
 CLEVER has automatic question generator. So, they have some grammer and stuff. This paper tries to represent the question sentence as programe.   
-images, they first get the mask then run rcnn and get [shape, color, material, size, x, y ,z ] ... doable right. Not very tough for neural network to learn this.  
+images, they first get the mask then run rcnn and get [shape, color, material, size, x, y ,z ] ... doable right. Not very tough for neural network to learn this.  7x1 is the feature size from image.  
 
 Then they execute the question program on image features.  Done that's it. So, this can't be used for any general images. Very specific datasets like CLEVER, minecrafts wud work.
 
