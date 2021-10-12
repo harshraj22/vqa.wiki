@@ -8,6 +8,7 @@
 - [RSTNet: Captioning with Adaptive Attention on Visual and Non-Visual Words](https://github.com/harshraj22/vqa/wiki/RSTNet:-Captioning-with-Adaptive-Attention-on-Visual-and-Non-Visual-Words)
 - [Towards VQA Models That Can Read](https://github.com/harshraj22/vqa/wiki/Towards-VQA-Models-That-Can-Read)
 - [Show, Ask, Attend and Answer](https://github.com/harshraj22/vqa/wiki/Show,-Ask,-Attend,-and-Answer:-A-Strong-Baseline-For-Visual-Question-Answering)
+- [NS VQA](https://github.com/harshraj22/vqa/wiki/Neural-Symbolic-VQA)
 
 ## Ideas:
 - [Idea List](https://github.com/harshraj22/vqa/wiki/Ideas).
