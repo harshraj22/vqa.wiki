@@ -56,3 +56,4 @@ Weight Normalization:  <a href="https://proceedings.neurips.cc/paper/2016/file/e
 - Sparse matrices <br>    
 - [Bayesian optimisation and Reinforcement Learning](https://ece.iisc.ac.in/~sayak/documents/google_poster.pdf)
 - Geomtric Deep Learning
+- 3D Computer Vision
