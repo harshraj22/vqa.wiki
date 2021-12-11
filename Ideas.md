@@ -50,7 +50,7 @@ Weight Normalization:  <a href="https://proceedings.neurips.cc/paper/2016/file/e
 
 <hr>
 <br>
-- Bayesian Deep Learning
-- Meta Learning
-- Self supervised Deep Learning
-- Sparse matrices
+- Bayesian Deep Learning     
+- Meta Learning      
+- Self supervised Deep Learning     
+- Sparse matrices     
