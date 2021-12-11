@@ -54,3 +54,5 @@ Weight Normalization:  <a href="https://proceedings.neurips.cc/paper/2016/file/e
 - Meta Learning <br>     
 - Self supervised Deep Learning <br>    
 - Sparse matrices <br>    
+- [Bayesian optimisation and Reinforcement Learning](https://ece.iisc.ac.in/~sayak/documents/google_poster.pdf)
+- Geomtric Deep Learning
