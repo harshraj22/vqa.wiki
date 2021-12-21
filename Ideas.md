@@ -50,6 +50,7 @@ Weight Normalization:  <a href="https://proceedings.neurips.cc/paper/2016/file/e
 
 <hr>
 <br>
+
 - Bayesian Deep Learning <br>                        
 - Meta Learning <br>     
 - [Self supervised Deep Learning](https://medium.com/sharechat-techbyte/video-content-moderation-using-semi-supervised-learning-with-few-labeled-examples-94d9a7f2c05b) <br>    
