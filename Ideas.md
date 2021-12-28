@@ -35,6 +35,7 @@ Space Efficient tensor operations:
 * progressive learning
 * Continual Learning
 * Weight Normalization
+* Pseudo-labeling
 
 <hr>
 
