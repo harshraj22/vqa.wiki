@@ -61,3 +61,7 @@ Weight Normalization:  <a href="https://proceedings.neurips.cc/paper/2016/file/e
 - 3D Computer Vision
 
 - [SinGan](https://github.com/tamarott/SinGAN)
+
+<hr>
+
+- Fedrated Learning
